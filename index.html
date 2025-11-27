@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1"/>
+        <title>Cantinho do café</title>
+        <link rel="stylesheet" href="styles.css"/>
+        <title></title>
+    </head>
+    <body>
+        <header id="topo">
+            <div class="header-conteudo">
+                <h1><img class="titulo-logo" src="assets/cantinho do café.png" alt="cantinho do café"></h1>
+            </div>
+
+            <form class="barra-de-pesquisa" action="#" method="get">
+                <label for="campo-buscca" class="sr-only">Procurando algo?</label>
+                <input type="text" placeholder="buscar produto..." id="campo-buscca" name="q">
+                <button>buscar</button>
+            </form>
+
+            <div class="header-direita">
+                <img src="assets/silhueta.png" alt="silhueta de usuário" class="icone-usuario">
+                <p class="acount-acess">Acesse sua conta<br>OU<br>Crie sua conta</p>
+                <img src="assets/carrinho.png" alt="carrinho de compras" class="icone-carrinho" id="abrir-carrinho">
+                <img src="assets/coração.png" alt="coração de favoritos" class="icone-coracao">
+            </div>
+        </header>
+        <main>
+            <!-- categoria de produtos -->
+            <section class="categorias">
+                <h2>Categorias</h2>
+
+                <div class="categorias-container">
+                    <div class="categoria-box" data-categoria="Cafés especiais">
+                        <img src="assets/cafés_especiais.png" alt="Cafés especiais">
+                        <div class="categoria-texto">
+                            <ul>
+                                <li>Cafés especiais</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="categoria-box" data-categoria="Doces & acompanhamentos">
+                        <img src="assets/doces_e_acompanhamentos.png" alt="Doces e acompanhamentos">
+                        <div class="categoria-texto">
+                            <ul>
+                                <li>Doces & acompanhamentos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Grade de produtos em card -->
+            <h2 class="titulo-produtos">Produtos</h2>
+            <section class="lista-produtos">
+
+
+                <article class="card-produto" data-categoria="Cafés especiais">
+                    <div class="imagem-macchiato">
+                        <img src="assets/café_macchiato.png" alt="Café macchiato 250g">
+                    </div>
+
+                    <div class="produto-info">
+                        <h3 class="nome-produto">Café macchiato</h3>
+
+                        <p class="categoria">Cafés especiais</p>
+
+                        <p class="produto-descricao">
+                            "Café expresso forte com espuma densa por cima, ideal para quem gosta de sabor intenso."
+                        </p>
+
+                        <p class="preco-produto" data-preco="12.00">R$ 12,00</p>
+
+                        <div class="controle-quantidade">
+                            <button class="botao-menor">-</button>
+                            <span class="quantidade">0</span>
+                            <button class="botao-maior">+</button>
+                            <button class="botao-adicionar">
+                                <img src="assets/carrinho.png" alt="Adicionar ao carrinho" class="carrinho-lista-produtos">
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" data-categoria="Cafés especiais">
+                    <div class="imagem-cappuccino">
+                        <img src="assets/cappuccino.png" alt="cappuccino 250g">
+                    </div>
+
+                    <div class="produto-info">
+                        <h3 class="nome-produto">Cappuccino</h3>
+
+                        <p class="categoria">Cafés especiais</p>
+
+                        <p class="produto-descricao">
+                            "Mistura equilibrada de café expresso, leite vaporizado e espuma cremosa."
+                        </p>
+
+                        <p class="preco-produto" data-preco="20.00">R$ 20,00</p>
+
+                        <div class="controle-quantidade">
+                            <button class="botao-menor">-</button>
+                            <span class="quantidade">0</span>
+                            <button class="botao-maior">+</button>
+                            <button class="botao-adicionar">
+                                <img src="assets/carrinho.png" alt="Adicionar ao carrinho" class="carrinho-lista-produtos">
+                            </button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card-produto" data-categoria="Doces & acompanhamentos">
+                    <div class="imagem-brownie">
+                        <img src="assets/brownie.png" alt="brownie 150g">
+                    </div>
+
+                    <div class="produto-info">
+                        <h3 class="nome-produto">Brownie</h3>
+
+                        <p class="categoria">Doces & acompanhamentos</p>
+
+                        <p class="produto-descricao">
+                            "Brownie artesanal com chocolate meio amargo, textura macia e pedaços intensos."
+                        </p>
+
+                        <p class="preco-produto" data-preco="8.00">R$ 8,00</p>
+
+                        <div class="controle-quantidade">
+                            <button class="botao-menor">-</button>
+                            <span class="quantidade">0</span>
+                            <button class="botao-maior">+</button>
+                            <button class="botao-adicionar">
+                                <img src="assets/carrinho.png" alt="Adicionar ao carrinho" class="carrinho-lista-produtos">
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card-produto" data-categoria="Doces & acompanhamentos">
+                    <div class="imagem-croissant">
+                        <img src="assets/croissant.png" alt="Café macchiato 150g">
+                    </div>
+
+                    <div class="produto-info">
+                        <h3 class="nome-produto">Croissant</h3>
+
+                        <p class="categoria">Doces & acompanhamentos</p>
+
+                        <p class="produto-descricao">
+                            "Crocante por fora e macio por dentro, com recheio leve e aromático."
+                        </p>
+
+                        <p class="preco-produto" data-preco="11.00">R$ 11,00</p>
+
+                        <div class="controle-quantidade">
+                            <button class="botao-menor">-</button>
+                            <span class="quantidade">0</span>
+                            <button class="botao-maior">+</button>
+                            <button class="botao-adicionar">
+                                <img src="assets/carrinho.png" alt="Adicionar ao carrinho" class="carrinho-lista-produtos">
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </section>
+            <!-- Tabela de Cafés expressos -->
+            <section class="secao-tabela">
+                <h3>Café expresso</h3>
+                <table class="tabela-precos">
+                    <img src="assets/café.png" alt="café simples" class="café">
+                    <thead>
+                        <tr>
+                            <th>Tamanho</th>
+                            <th>Volume médio</th>
+                            <th>Preço</th>
+                            <th>Adicionar</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="nome-produto">Pequeno</td>
+                            <td>120 ml</td>
+                            <td class="preco-produto" data-preco="9.00">R$ 9,00</td>
+                            <td>
+                                <div class="controle-quantidade controle-tabela">
+                                    <button class="btn-menor" type="button">-</button>
+                                    <span class="quantidade">0</span>
+                                    <button class="btn-maior" type="button">+</button>
+                                    <button class="btn-adicionar" type="button">
+                                        <img src="assets/carrinho.png" alt="Adicionar ao carrinho" class="carrinho-lista-produtos">
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="nome-produto">Médio</td>
+                            <td>200 ml</td>
+                            <td class="preco-produto" data-preco="13.00">R$ 13,00</td>
+                            <td>
+                                <div class="controle-quantidade controle-tabela">
+                                    <button class="btn-menor" type="button">-</button>
+                                    <span class="quantidade">0</span>
+                                    <button class="btn-maior" type="button">+</button>
+                                    <button class="btn-adicionar" type="button">
+                                        <img src="assets/carrinho.png" alt="Adicionar ao carrinho" class="carrinho-lista-produtos">
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="nome-produto">Grande</td>
+                            <td>300 ml</td>
+                            <td class="preco-produto" data-preco="17.50">R$ 17,50</td>
+                            <td>
+                                <div class="controle-quantidade controle-tabela">
+                                    <button class="btn-menor" type="button">-</button>
+                                    <span class="quantidade">0</span>
+                                    <button class="btn-maior" type="button">+</button>
+                                    <button class="btn-adicionar" type="button">
+                                        <img src="assets/carrinho.png" alt="Adicionar ao carrinho" class="carrinho-lista-produtos">
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <!-- Footer com link's -->
+        <footer>
+            <p>© 2024 Cantinho do Café – Todos os direitos reservados.</p>
+            <nav aria-label="Links úteis">
+                <ul class="links-footer">
+                    <li><a href="#topo">Voltar para o topo</a></li>
+                    <li><a href="#destaques">Ver produtos</a></li>
+                </ul>
+            </nav>
+        </footer>
+        <!-- Painel lateral do carrinho -->
+        <section>
+            <div id="painel-carrinho" class="carrinho-fechado">
+                <div class="carrinho-header">
+                    <img src="assets/voltar.png" alt="asset de voltar" class="botão-voltar" id="botão-fechar-carrinho">
+                    <h2>Carrinho</h2>
+                </div>
+
+                <div id="itens-carrinho" style="flex: 1; overflow-y: auto; margin: 10px 0;">
+                    </div>
+
+                <div class="carrinho-footer">
+                    <p>Total:<span id="total">R$0,00</span></p>
+                    <button id="Limpar">Limpar carrinho</button>
+                    <button id="finalizar">Finalizar compra</button>
+                </div>
+            </div>
+        </section>
+        <script src="script.js"></script>
+    </body>
+</html>

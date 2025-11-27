@@ -1,0 +1,416 @@
+header {
+    background-color: #974D34;
+    color: white;
+    padding: 40px 0px;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.header-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.titulo-logo {
+    width: 200px;
+    height: auto;
+    position: absolute;
+    left: 150px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.barra-pesquisa input {
+    padding: 5px;
+}
+
+.barra-pesquisa button {
+    padding: 5px 10px;
+}
+
+.icone-usuario  {
+    width: 100px;
+    height: auto;
+    position: absolute;
+    right: 500px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.acount-acess {
+    font-style: oblique;
+    font-size: 18px;
+    color: black;
+    width: 150px;
+    height: auto;
+    position: absolute;
+    right: 375px;
+    top: 35%;
+    transform: translateY(-50%);
+}
+
+.icone-carrinho  {
+    width: 75px;
+    height: auto;
+    position: absolute;
+    right: 150px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.icone-coracao  {
+    width: 100px;
+    height: auto;
+    position: absolute;
+    right: 250px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+body {
+    background-color: #D9C3B8;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    padding: 40px 80px;
+}
+
+/* ---- CATEGORIAS ---- */
+
+.faixa-categorias {
+    margin-bottom: 30px;
+}
+
+.categorias {
+    margin-bottom: 50px;
+}
+
+.categorias h2 {
+    margin-bottom: 20px;
+    font-style: oblique;
+    font-size: 24px;
+    color: #4b1d10;
+}
+
+.categoria-box {
+    width: 230px;
+    background-color: #f5e2d7;
+    border: 2px solid #cfa892;
+    border-radius: 12px;
+    padding: 12px;
+    float: left;
+    margin-right: 20px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.categoria-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.categoria-box img {
+    width: 160px;
+    height: auto;
+    border-radius: 100%;
+    margin-bottom: 10px;
+    border: 3px solid #8b4a2f;
+}
+
+.categoria-box ul {
+    list-style: square;
+    margin: 0;
+    padding: 0;
+}
+
+.categoria-box li {
+    font-size: 16px;
+    color: #4b1d10;
+    font-weight: 500;
+    font-style: oblique;
+}
+
+.categorias-container::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ---- Lista de Produtos ---- */
+
+.titulo-produtos {
+    font-size: 24px;
+    font-style: oblique;
+    color: #4b1d10;
+    margin-bottom: 20px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+
+.cafés-especiais {
+    width: 200px;
+    height: auto;
+    float: right;
+    margin-top: 10px;
+}
+
+.doces-e-acompanhamentos {
+    width: 200px;
+    height: auto;
+    float: right;
+    margin-top: 10px;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px;
+}
+
+.card-produto {
+    background-color: #F5E2D7;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.imagem-macchiato img,
+.imagem-cappuccino img,
+.imagem-brownie img,
+.imagem-croissant img {
+    width: 100%;
+    height: auto;
+    max-width: 300px;
+    border-radius: 6px;
+}
+
+
+.imagem-macchiato,
+.imagem-cappuccino,
+.imagem-brownie,
+.imagem-croissant {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.produto-info h3 {
+    margin: 0 0 4px 0;
+}
+
+.produto-categoria {
+    margin: 0 0 12px 0;
+    font-size: 0.9rem;
+}
+
+.produto-controles {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.produto-info h3 {
+    margin: 0 0 4px 0;
+    font-style: oblique;
+}
+
+.produto-descricao {
+    font-style: oblique;
+}
+
+.categoria {
+    font-style: oblique;
+}
+
+.preco {
+    font-weight: bold;
+}
+
+.preco-produto {
+    font-style: oblique;
+}
+
+.btn-menor, .btn-maior, .btn-add-carrinho {
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+.carrinho-lista-produtos {
+    width: 10px;
+    height: auto;
+}
+
+/* ---- Tabela de Cafés ---- */
+
+.café {
+    width: 600px;
+    height: auto;
+    margin-bottom: 24px;
+}
+
+.secao-tabela {
+    margin-top: 40px;
+}
+
+.secao-tabela h3 {
+    margin-bottom: 10px;
+    font-style: oblique;
+    font-size: 24px;
+}
+
+.tabela-precos {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 600px;
+    background-color: #f4ddcf;
+}
+
+.tabela-precos th,
+.tabela-precos td {
+    border: 1px solid #8b4a2f;
+    padding: 8px 12px;
+    text-align: left;
+    font-size: 0.9rem;
+    font-style: oblique;
+}
+
+.tabela-precos th {
+    background-color: #c07047;
+    color: #fff;
+}
+
+.controle-tabela {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.tabela-precos .btn-menor,
+.tabela-precos .btn-maior,
+.tabela-precos .btn-adicionar {
+    padding: 2px 6px;
+    font-size: 12px;
+}
+
+.tabela-precos .quantidade {
+    min-width: 18px;
+    text-align: center;
+    font-size: 12px;
+}
+
+
+footer {
+    background-color: #974D34;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+    font-style: oblique;
+}
+
+a {
+    color: #4b1d10;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #2f1208;
+}
+
+/* ---- Carrinho Lateral ---- */
+
+#painel-carrinho {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 400px;
+    height: 100%;
+    background-color: #f8f3ef;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.3);
+    transition: right 0.4s ease;
+    padding: 20px;
+    z-index: 9999;
+}
+
+#painel-carrinho.aberto {
+    right: 0;
+}
+
+.carrinho-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.botão-voltar {
+    width: 45px;
+    cursor: pointer;
+}
+
+.carrinho-footer {
+    position: absolute;
+    bottom: 20px;
+    width: 90%;
+}
+
+.carrinho-footer button {
+    width: 100%;
+    padding: 10px 0;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#Limpar {
+    background-color: #d66;
+    color: white;
+}
+
+#finalizar {
+    background-color: #6dbe6d;
+    color: white;
+}
+
+#painel-carrinho {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 360px;
+    height: 100%;
+    background-color: #d2b7a3;
+    border-left: 3px solid #8a4f36;
+    padding: 20px;
+    box-shadow: -4px 0 10px rgba(0,0,0,0.2);
+    transition: transform 0.4s ease;
+    z-index: 9999;
+}
+
+.carrinho-fechado {
+    transform: translateX(100%);
+}
+
+.carrinho-aberto {
+    transform: translateX(0);
+}
+
+.categoria-box.ativa {
+    box-shadow: 0 0 0 3px #8b4a35;
+    transform: translateY(-3px);
+}
+
